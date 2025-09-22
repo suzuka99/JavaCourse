@@ -1,0 +1,12 @@
+・実装内容の要約
+kadai16.txtを更新
+
+・動作確認手順（リモート）
+https://github.com/suzuka99/JavaCourse/edit/kadai16/kadai16.txt
+上記から中身を確認
+
+・期待する出力
+kadai16.txtに記述がある
+
+・影響範囲
+特になし
